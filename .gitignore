@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# env
+.env
+.env*.local
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Keep paid PDFs and deployment archives out of git
+/private-assets/*.pdf
+/LastMinuteCBSE-BST-2027.pdf
+/LastMinuteCBSE-Website.zip
